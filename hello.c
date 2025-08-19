@@ -1,7 +1,13 @@
-#include <stdio.h>  
+/* hello.c
+ * Самый простой пример «Hello, world!» на C.
+ * Скомпилировать можно любой поддерживаемый компилятор (gcc, clang,
+ * MSVC). В примере используется стандарт C11.
+ */
+#include <stdio.h>
 
-int main(void) 
-{  
-    printf("Hello, World!\n");  
-    return 0;  
-}  
+int main(void)                 /* void → аргументы не передаются */
+{
+    /* Выводим строку и перевод строки */
+    printf("Hello, world!\n");
+    return 0;                  /* 0 — успешное завершение */
+}
